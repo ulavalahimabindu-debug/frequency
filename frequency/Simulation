@@ -1,0 +1,3 @@
+iverilog -o freq_sim frequency_divider.v frequency_divider_tb.v
+vvp freq_sim
+gtkwave frequency_divider.vcd

@@ -1,0 +1,6 @@
+frequency-divider/
+├── README.md
+├── frequency_divider.v
+├── frequency_divider_tb.v
+└── simulation/
+    └── waveform.png

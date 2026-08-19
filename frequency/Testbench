@@ -1,0 +1,27 @@
+module frequency_divider_tb;
+
+reg clk, rst;
+wire clk_out;
+
+frequency_divider uut (
+    .clk(clk),
+    .rst(rst),
+    .clk_out(clk_out)
+);
+
+always #5 clk = ~clk;
+
+initial begin
+    clk = 0;
+    rst = 1;
+
+    #10 rst = 0;
+    #100 $finish;
+end
+
+initial begin
+    $dumpfile("frequency_divider.vcd");
+    $dumpvars(0, frequency_divider_tb);
+end
+
+endmodule

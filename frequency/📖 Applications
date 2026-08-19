@@ -1,0 +1,8 @@
+Digital clocks — generating slower clock signals.
+Microprocessors — providing different clock frequencies.
+Communication systems — generating required carrier/clock frequencies.
+UART systems — generating baud-rate clocks.
+Timers and counters — producing slower timing signals.
+FPGA systems — creating clocks for different modules.
+PWM systems — generating timing signals.
+Frequency synthesizers — dividing high-frequency signals.
